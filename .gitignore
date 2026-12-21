@@ -1,0 +1,11 @@
+# ARA 3083 · Myth Chronicler · Floating Castles
+node_modules/
+*.log
+.env
+.env.local
+.DS_Store
+.idea/
+.vscode/
+*.swp
+dist/
+coverage/
